@@ -85,11 +85,13 @@ README.md                 本文档
 - 矢量转换引擎为 Windows x64 程序；网页版本身跨平台可用，但矢量功能需 Windows 本地引擎。
 - 端口 17865~17874 均被占用时会提示无法启动，可关闭占用程序或设置 `IMAGEFORGE_PORT`。
 
-## 发布到 GitHub
+## GitHub 仓库与下载
 
-源码仓库已在本机初始化并提交（`git log` 可查看）。如需创建远端仓库并上传 Release 资产：
+- 仓库：<https://github.com/mrzhaolx/imageforge>
+- 最新 Release：<https://github.com/mrzhaolx/imageforge/releases/latest>
+- 直接下载：
+  - [ImageForge-Portable.exe](https://github.com/mrzhaolx/imageforge/releases/download/v1.0.0/ImageForge-Portable.exe)（6.5 MB，双击即用）
+  - [ImageForge-Portable.zip](https://github.com/mrzhaolx/imageforge/releases/download/v1.0.0/ImageForge-Portable.zip)（10.7 MB，完整便携包）
+  - [ImageForge-Web.zip](https://github.com/mrzhaolx/imageforge/releases/download/v1.0.0/ImageForge-Web.zip)（25 KB，单文件网页版）
 
-1. 安装并登录 GitHub CLI：`gh auth login`
-2. 双击 `publish_github.bat`，它会创建公开仓库 `imageforge`、推送源码，并把 `dist/final/` 下的便携 EXE、便携 ZIP、网页版 ZIP 作为 `v1.0.0` Release 发布。
-
-这一步需要你本人的 GitHub 账号授权，代理无法代替完成登录。
+`publish_github.bat` 保留作为本地重新发布/更新 Release 的脚本（需本机安装并登录 GitHub CLI）。
